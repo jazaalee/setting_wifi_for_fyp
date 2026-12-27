@@ -7,8 +7,8 @@
 #include "esp_log.h"
 #include "nvs_flash.h"
 
-#define WIFI_SSID "Stormfiber@"
-#define WIFI_PASS "@@@@@@@@"
+#define WIFI_SSID "xxxxxxx"
+#define WIFI_PASS "xxxxxxx"
 
 static const char *TAG = "WIFI_TEST";
 
